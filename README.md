@@ -16,7 +16,7 @@ sudo reboot
 ```
 
 # B. Firmware update
-On **Ubuntu 24.04 LTS you can install `fwupd` (the Linux firmware updater that works with ThinkPad firmware via LVFS) directly from the official repositories. For more info, plz see [Arch linux wiki](https://wiki.archlinux.org/title/Fwupd)
+On **Ubuntu 24.04 LTS** you can install `fwupd` (the Linux firmware updater that works with ThinkPad firmware via LVFS) directly from the official repositories. For more info, plz see [Arch linux wiki](https://wiki.archlinux.org/title/Fwupd)
 
 ## 1. Install `fwupd`
 `sudo apt install fwupd -y`
